@@ -1,1 +1,5 @@
 *.in
+
+# allow sample, ignore txt
+*.txt
+!d*-sample.txt
